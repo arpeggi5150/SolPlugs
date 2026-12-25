@@ -1,4 +1,4 @@
 # SolPlugs — instructions for agents
 
 ## CI workflows
-- Exception (owner-approved 2026-11-17): `publish.yml` runs its own jobs. It builds the Windows VST3 and CLAP bundles and publishes them to arpeggi5150/SolPlugs-Releases on a `v*` tag, because the shared release workflow needs signing secrets this repo does not have. Keep it narrow: it is not a model for other workflows.
+- No release workflow and no secret here (Zee hard rule, Dec 24 2026). Releases go through the central route: AI-Vault `.github/workflows/solplugs-release.yml` builds and stages, the shared-workflows publisher publishes to ZeeCreations/SolPlugs-Releases, the Registrar registers and pushes the board card. Never add a token or a publish workflow to this repo.
